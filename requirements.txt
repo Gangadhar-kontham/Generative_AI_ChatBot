@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+langchain
+langchain-openai
+langchain-groq
+langchain-google-genai
+langchain-huggingface
+langchain-community
+langchain-core
+faiss-cpu
+pypdf
+openai
+google-generativeai
+groq
